@@ -1,5 +1,8 @@
+import { ThemeModeScript } from "flowbite-react";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import Header from "@/components/Header";
+import Dfooter from "@/components/Dfooter";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -18,11 +21,18 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
+     <html suppressHydrationWarning>
+      <head>
+        <ThemeModeScript />
+      </head>
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
+        <Header />
+        <main className="dark:bg-gray-900">
         {children}
+        </main>
+        <Dfooter />
       </body>
     </html>
   );

@@ -1,6 +1,5 @@
 
 import { Button, Navbar, NavbarBrand, NavbarCollapse, NavbarLink, NavbarToggle, DarkThemeToggle } from "flowbite-react";
-import { FaBookOpen } from "react-icons/fa";
 import Link from "next/link";
 
 function Header() {

@@ -1,17 +1,19 @@
 import { ThemeModeScript } from "flowbite-react";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Roboto} from "next/font/google";
 import "./globals.css";
 import Header from "@/components/Header";
 import Dfooter from "@/components/Dfooter";
 
-const geistSans = Geist({
+const geistSans = Roboto({
   variable: "--font-geist-sans",
   subsets: ["latin"],
+  weight: "400"
 });
 
-const geistMono = Geist_Mono({
+const geistMono = Roboto({
   variable: "--font-geist-mono",
   subsets: ["latin"],
+  weight: "400"
 });
 
 export const metadata = {

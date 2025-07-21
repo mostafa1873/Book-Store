@@ -1,6 +1,6 @@
 import React from 'react'
 
-function page() {
+function Page() {
   return (
     <div className='w-full h-screen grid content-center justify-center dark:text-white text-8xl'>
       About Page
@@ -8,4 +8,4 @@ function page() {
   )
 }
 
-export default page
+export default Page

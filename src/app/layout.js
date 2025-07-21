@@ -4,7 +4,7 @@ import "./globals.css";
 import Header from "@/components/Header";
 import Dfooter from "@/components/Dfooter";
 
-// استخدم نسخة واحدة فقط من Inter
+
 const inter = Inter({
   subsets: ["latin"],
   weight: "400",
@@ -20,7 +20,7 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en" className={inter.variable} suppressHydrationWarning>
-      <head>
+       <head>
         <ThemeModeScript />
       </head>
       <body className="antialiased">

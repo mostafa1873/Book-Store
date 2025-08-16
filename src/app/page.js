@@ -1,7 +1,7 @@
-import Faq from "@/components/Faq";
-import Filter from "@/components/Filter";
-import Hero from "@/components/Hero";
-import Mobile from "@/components/Mobile";
+import Faq from "@/_components/Faq";
+import Filter from "@/_components/Filter";
+import Hero from "@/_components/Hero";
+import Mobile from "@/_components/Mobile";
 
 
 

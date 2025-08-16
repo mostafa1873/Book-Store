@@ -1,8 +1,8 @@
 import { ThemeModeScript } from "flowbite-react";
 import { Inter } from "next/font/google";
 import "./globals.css";
-import Header from "@/components/Header";
-import Dfooter from "@/components/Dfooter";
+import Header from "@/_components/Header";
+import Dfooter from "@/_components/Dfooter";
 
 
 const inter = Inter({
